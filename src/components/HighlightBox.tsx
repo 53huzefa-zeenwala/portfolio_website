@@ -55,7 +55,10 @@ const HighlightBox = ({
   });
 
   return (
-    <div ref={ref} className={`${className} will-change-transform`}>
+    <div
+      ref={ref}
+      className={`${className} will-change-transform opacity-0 scale-[60%]`}
+    >
       <div
         className={`mainBox ${rowClassName} h-full w-full flex flex-start flex-col sm:flex-row relative bg-background rounded-[30px] tracking-wide text-gray font-medium`}
       >
